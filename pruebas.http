@@ -1,0 +1,57 @@
+###
+GET http://localhost:1234/habitos
+
+###
+GET http://localhost:1234/habitos/cab7cc28-669a-11f1-bcec-98fa9b0baae4
+
+### recuparar todas las Habitos por title
+
+GET http://localhost:1234/habitos?title=Correr
+
+###
+
+POST http://localhost:1234/habitos
+    Content-Type: application/json
+
+{
+    "title": "Escribir codigo",
+    "fecha_inicio": "2026-05-05",
+    "lugar": "habitacion",
+    "nota": "Exelente practica"
+  }
+
+###
+
+PATCH http://localhost:1234/habitos/3499807d-6769-11f1-bcec-98fa9b0baae4
+    Content-Type: application/json
+
+    {
+        "title" : "camina por la ciudad de biscucuy y alrrededores"
+    }
+
+###
+DELETE http://localhost:1234/habitos/34997ba0-6769-11f1-bcec-98fa9b0baae4
+
+###
+GET  http://localhost:1234/usuarios/user
+
+###
+
+POST http://localhost:1234/usuarios/register
+    Content-Type: application/json
+
+{
+    "name": "Estrella01",
+    "email": "lucero@gmail.com",
+    "password": "Niverso25*"
+}
+
+###
+
+POST http://localhost:1234/usuarios/login
+    Content-Type: application/json
+
+{
+    "email": "Rey@correo.com",
+    "password": "clave111*"
+}
